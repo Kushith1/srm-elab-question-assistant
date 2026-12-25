@@ -1,0 +1,10 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local captures may contain coursework or personal data.
+*.local.json
+elab-reference-library.json
+elab-challenge.json

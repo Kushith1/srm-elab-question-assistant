@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body {
+  width: 380px; margin: 0; padding: 16px;
+  color: #172033; background: #f7f8fb;
+  font: 13px/1.45 system-ui, sans-serif;
+}
+h1 { font-size: 18px; margin: 0; }
+h2 { font-size: 14px; margin: 16px 0 8px; }
+.sub, .note { color: #647084; }
+button, .fileButton {
+  display: inline-block; border: 0; border-radius: 7px;
+  padding: 9px 11px; margin: 4px 4px 4px 0;
+  background: #2459c4; color: white; cursor: pointer;
+  font: inherit;
+}
+button:disabled { opacity: .45; cursor: not-allowed; }
+.fileButton { background: #596579; }
+.fileButton input { display: none; }
+#status, #matchResult {
+  padding: 9px; margin-top: 8px; border-radius: 7px;
+  background: white; border: 1px solid #e1e5ed;
+}
+pre {
+  max-height: 145px; overflow: auto; white-space: pre-wrap;
+  overflow-wrap: anywhere; background: white; border: 1px solid #e1e5ed;
+  border-radius: 7px; padding: 9px; font-size: 11px;
+}
+.actions { display: flex; align-items: center; gap: 4px; }
+.matchTitle { font-weight: 700; }
+.solution {
+  max-height: 180px; overflow: auto; white-space: pre;
+  background: #111827; color: #e5e7eb; padding: 9px;
+  border-radius: 7px; font: 11px/1.4 ui-monospace, monospace;
+}
+.small { color: #647084; font-size: 11px; }
+.note { font-size: 11px; margin-top: 14px; }

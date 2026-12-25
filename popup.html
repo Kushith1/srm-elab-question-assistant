@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eLab Question Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>eLab Question Assistant</h1>
+    <p class="sub">Local question capture and reference matching</p>
+
+    <button id="capture">Capture current challenge</button>
+    <div id="status" role="status">Open an eLab challenge, then capture it.</div>
+
+    <section>
+      <h2>Current page</h2>
+      <pre id="preview">No challenge captured yet.</pre>
+      <button id="save" disabled>Save to local library</button>
+      <button id="exportCurrent" disabled>Export current JSON</button>
+    </section>
+
+    <section>
+      <h2>Reference library</h2>
+      <div class="actions">
+        <button id="exportLibrary">Export library</button>
+        <label class="fileButton">Import JSON
+          <input id="importFile" type="file" accept=".json,application/json">
+        </label>
+      </div>
+      <div id="matchResult">Capture a page to search your local library.</div>
+    </section>
+
+    <p class="note">No data is sent to a server. This extension does not paste or submit answers.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
